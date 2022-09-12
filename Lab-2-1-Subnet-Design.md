@@ -11,4 +11,6 @@ Knowing what mode you are in is easy to see as its lined up next to the device n
 - (config)interface vlan 100 (brings you into vlan interface config mode)
 - (config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
 
+Make sure you are using the correct assigned ports based on what VLAN the device is in, I just connected the devices based in numberical order so I started with Facstaff01 and assigned it the first port (Fastethernet 0/1) instead of using 0/4 which was a proper port on the 100 vlan, that caused some initial problems
+
 
