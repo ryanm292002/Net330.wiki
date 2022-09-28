@@ -17,6 +17,8 @@
 1. change the connection type to serial 
 2. change serial line to serial port (ex. COM4) found in device manager
 
+
+# HELPFUL TIPS AND COMMANDS IN THE CLI
 - Say no for setup wizard
 
 - 'en' enter privileged mode
