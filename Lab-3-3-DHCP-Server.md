@@ -7,7 +7,8 @@ This lab was using a packet tracer file to get a dhcp server and use it to assig
 - multi layer switch act as routers for vlans 
 - DHCP requests cant get past a router without helper address
 
-inside of an interface vlan ###: 
+inside of an interface vlan ### (config-if): 
+
  'ip helper-address _ip of dhcp server_' 
 
 REPEAT FOR EVERY VLAN 
