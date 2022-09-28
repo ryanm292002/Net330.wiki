@@ -4,10 +4,12 @@ Lab was basically a mix of previous labs, adding a DHCP and DNS server to a coup
 `(config)interface range FastEthernet 0/x-y` (let's you configure multiple ports at one time)
 `(config-if-range)switchport access vlan x` (defines the vlan for all ports in the range)
 
-**turn on routing **
+**turn on routing**
+
 `(config)ip routing`
 
 **Add VLANs to Router**
+
 `(config)interface vlan 100`
 
 **Add IP addresses (gateways) to VLAN interfaces,after running above command**
