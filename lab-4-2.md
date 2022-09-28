@@ -1,7 +1,9 @@
 Lab was basically a mix of previous labs, adding a DHCP and DNS server to a couple of different vlans. 
 
-** Configure ports to be on vlan **
+**Configure ports to be on vlan**
+
 `(config)interface range FastEthernet 0/x-y` (let's you configure multiple ports at one time)
+
 `(config-if-range)switchport access vlan x` (defines the vlan for all ports in the range)
 
 **turn on routing**
