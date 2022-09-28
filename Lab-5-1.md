@@ -1,6 +1,5 @@
 Lab Setting up 3 switches: One is router/MLS, add both vlans then two edge switches each with the respective vlan
 
-# Helpful commands and tips
 
 ***
 
